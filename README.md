@@ -133,4 +133,4 @@ The final submission includes three publicly accessible links:
 
 1. **GitHub Repository** https://github.com/prantonub/Assignment-3-Next-Level
 2. **ERD**  https://tinyurl.com/3xbe9mrj
-3. **Viva Video** – Contains all four required viva answers.
+3. **Viva Video** https://youtu.be/6xlhft7JaK8?si=ALG7MafT-VaU0XAG
